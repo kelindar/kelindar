@@ -32,7 +32,8 @@ I've spent my career building systems that scale — sometimes even as planned. 
 * [kelindar/ecs](https://github.com/kelindar/ecs) - high-performance entity component system in pure Go
 * [kelindar/event](https://github.com/kelindar/event) - simple internal event bus for Go applications
 * [kelindar/lua](https://github.com/kelindar/lua) - wrapper around LUA script executor for long-running scripts
-* [kelindar/tales](https://github.com/kelindar/tales) - multi-actor event logging in S3  in Go
+* [kelindar/noise](https://github.com/kelindar/noise) - noise generation (simplex, fbm, white) and sparse point sampling algorithms for Go
+* [kelindar/tales](https://github.com/kelindar/tales) - multi-actor event logging in S3 in Go
 * [kelindar/tcp](https://github.com/kelindar/tcp) - simple TCP server in Go
 * [kelindar/process](https://github.com/kelindar/process) - Go library for process usage retrieval
 * [kelindar/roaring](https://github.com/kelindar/roaring) - Implementation of roaring bitmaps, backed by dense SIMD containers
