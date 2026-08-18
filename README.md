@@ -41,6 +41,7 @@ I've spent my career building systems that scale — sometimes even as planned. 
 * [kelindar/s3](https://github.com/kelindar/s3) - Slim AWS S3 client library for Go that implements the standard fs.FS interface
 * [kelindar/simd](https://github.com/kelindar/simd) - auto-vectorized SIMD math functions for Go
 * [kelindar/smutex](https://github.com/kelindar/smutex) - simple sharded mutual exclusion in Go
+* [kelindar/storage](https://github.com/kelindar/storage) - typed, resource-oriented document store backed by relational databases
 * [kelindar/xxrand](https://github.com/kelindar/xxrand) - XXH3-Based Pseudorandom Number Generator
 * [kelindar/iostream](https://github.com/kelindar/iostream) - Simple binary reader and writer for io.Reader/io.Writer streams
 * [kelindar/simplex](https://github.com/kelindar/simplex) - simplex noise in Go
