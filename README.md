@@ -28,6 +28,7 @@ I've spent my career building systems that scale — sometimes even as planned. 
 * [kelindar/tile](https://github.com/kelindar/tile) - 2D grid engine, built with data and cache friendly ways, includes pathfinding and observers
 * [kelindar/timeline](https://github.com/kelindar/timeline) - Scheduler of events for near real-time systems in Go
 * [kelindar/evolve](https://github.com/kelindar/evolve) - Go implementation of a binary genetic algorithm with random binary crossover & mutation
+* [kelindar/expr](https://github.com/kelindar/expr) - Bounded expression evaluation for JSON objects in Go
 * [kelindar/loader](https://github.com/kelindar/loader) - Go library that allows for downloading things from a URL (http, s3, ...)
 * [kelindar/ecs](https://github.com/kelindar/ecs) - high-performance entity component system in pure Go
 * [kelindar/event](https://github.com/kelindar/event) - simple internal event bus for Go applications
