@@ -22,6 +22,8 @@ I've spent my career building systems that scale — sometimes even as planned. 
 * [kelindar/binary](https://github.com/kelindar/binary) - generic and fast binary serializer for Go
 * [kelindar/bitmap](https://github.com/kelindar/bitmap) - zero-allocation dense bitmap index for Go
 * [kelindar/column](https://github.com/kelindar/column) - columnar in-memory db (structures-of-arrays) with querying and indexing in Go
+* [kelindar/floats](https://github.com/kelindar/floats) - store and search compressed vectors in Go with SIMD acceleration
+* [kelindar/table](https://github.com/kelindar/table) - embedded, multi-writer database with S3 persistence and automatic merging
 * [kelindar/folio](https://github.com/kelindar/folio) - automatically create web-based CMS based on Go structs
 * [kelindar/goap](https://github.com/kelindar/goap) - goal oriented action planning library in Go
 * [kelindar/intmap](https://github.com/kelindar/intmap) - fast uint32-to-uint32 hash map, about 20-50% faster than Go map
