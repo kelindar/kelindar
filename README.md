@@ -83,7 +83,7 @@ I've spent my career building systems that scale — sometimes even as planned. 
 
 📚 **Blogs & Papers** I have written in the past
 
-* [Technical Blog](https://rpc.io/) - My random blog posts around experimentation, performance and open source
+* [Technical Blog](https://kelindar.dev/) - My random blog posts around experimentation, performance and open source
 * [Ph.D Thesis](http://www.tara.tcd.ie/handle/2262/82892) - Supporting visual diagnosis of performance problems in multi-core and parallel software
 * [SIGCHI'14 Paper](https://dl.acm.org/doi/10.1145/2556288.2557350) - Design considerations for parallel performance tools
 * [IEEE Journal Paper](https://ieeexplore.ieee.org/document/7386691/) - Parallel Performance Problems on Shared-Memory Multicore Systems: Taxonomy and Observation
